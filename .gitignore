@@ -1,0 +1,13 @@
+target/
+data/
+*.mv.db
+*.trace.db
+*.lock.db
+.env
+.env.local
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.DS_Store
